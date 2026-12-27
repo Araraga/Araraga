@@ -1,20 +1,22 @@
 <div align="center">
 
-# Arga Aryanta
+<img src="./assets/hero-ascii-water.svg" alt="IoT · Software · UI/UX · Mobile" width="640" />
 
-**Full-Stack Web · Mobile Engineering · IoT & Embedded Systems · 3D CAD**
+# Arga Aryanta Indrafata
 
 Purwokerto, Indonesia · Informatics, Universitas Jenderal Soedirman
 
-[![GitHub Followers](https://img.shields.io/github/followers/Araraga?style=flat-square&color=18181B&labelColor=27272A&label=Followers)](https://github.com/Araraga?tab=followers)
-[![Public Repos](https://img.shields.io/badge/Repositories-40+-18181B?style=flat-square&labelColor=27272A)](https://github.com/Araraga?tab=repositories)
-[![Focus](https://img.shields.io/badge/Focus-Web%20%7C%20Mobile%20%7C%20IoT%20%7C%20CAD-8B6642?style=flat-square)](https://github.com/Araraga)
+**Full-Stack Web · Mobile Engineering · IoT & Embedded Systems · 3D CAD**
+
+I build end-to-end digital and hardware-connected products — from **Next.js full-stack apps** and **native/cross-platform mobile apps** to **ESP32/LoRa telemetry ecosystems** and **parametric mechanical 3D CAD**.
+
+<br />
+
+<img src="./assets/iopakan.gif" alt="IoPakan" width="600" />
 
 </div>
 
 ---
-
-I build end-to-end digital and hardware-connected products — from **Next.js full-stack apps** and **native/cross-platform mobile apps** to **ESP32/LoRa telemetry ecosystems** and **parametric mechanical 3D CAD**.
 
 ### Selected Work
 
@@ -83,9 +85,5 @@ I build end-to-end digital and hardware-connected products — from **Next.js fu
 <div align="center">
 
 <sub>Open for collaboration on full-stack web, mobile apps, IoT telemetry systems, and custom 3D engineering tools.</sub>
-
-<br /><br />
-
-<img src="./assets/iopakan.gif" alt="IoPakan" width="600" />
 
 </div>
