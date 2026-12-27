@@ -16,6 +16,30 @@ Purwokerto, Indonesia · Informatics, Universitas Jenderal Soedirman
 
 I build end-to-end digital and hardware-connected products — from **Next.js full-stack apps** and **native/cross-platform mobile apps** to **ESP32/LoRa telemetry ecosystems** and **parametric mechanical 3D CAD**.
 
+### Hardware CAD — Live 360° ASCII Turntables
+<sub>Rendered directly from production 3D CAD geometry (`iopakanv3.stl` & `bodystl.stl`) into lightweight zero-JS animated SVGs.</sub>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/Araraga/ioternak_app">
+        <img src="./assets/iopakan-ascii.svg" alt="IoPakan V3 360° ASCII CAD Animation" width="100%" />
+      </a>
+      <br />
+      <sub><strong>IoPakan V3</strong> — Automated Smart Livestock Feeder · <code>361.8 × 353.1 × 512.5 mm</code></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/Araraga/nodus-mobile">
+        <img src="./assets/nodus-ascii.svg" alt="NODUS V4 360° ASCII CAD Animation" width="100%" />
+      </a>
+      <br />
+      <sub><strong>NODUS V4</strong> — LoRa GPS Mountain Telemetry Node · <code>110.7 × 110.6 × 37.5 mm</code></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ### Selected Work
 
 | Project | Domain | Stack | Highlights |
