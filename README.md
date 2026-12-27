@@ -2,9 +2,9 @@
 
 <img src="./assets/hero-ascii-morph.svg" alt="IoT · Software · UI/UX · Mobile" width="640" />
 
-# Arga Aryanta Indrafata
+---
 
-Purwokerto, Indonesia · Informatics, Universitas Jenderal Soedirman
+<h3>Arga Aryanta Indrafata<br /><sub>Purwokerto, Indonesia · Informatics, Universitas Jenderal Soedirman</sub></h3>
 
 **Full-Stack Web · Mobile Engineering · IoT & Embedded Systems · 3D CAD**
 
