@@ -10,12 +10,6 @@ Purwokerto, Indonesia · Informatics, Universitas Jenderal Soedirman
 [![Public Repos](https://img.shields.io/badge/Repositories-40+-18181B?style=flat-square&labelColor=27272A)](https://github.com/Araraga?tab=repositories)
 [![Focus](https://img.shields.io/badge/Focus-Web%20%7C%20Mobile%20%7C%20IoT%20%7C%20CAD-8B6642?style=flat-square)](https://github.com/Araraga)
 
-<br />
-
-<a href="https://github.com/Araraga/ioternak_app">
-  <img src="./assets/iopakan-ascii.svg" alt="IoPakan V3 360° ASCII" width="520" />
-</a>
-
 </div>
 
 ---
@@ -89,5 +83,9 @@ I build end-to-end digital and hardware-connected products — from **Next.js fu
 <div align="center">
 
 <sub>Open for collaboration on full-stack web, mobile apps, IoT telemetry systems, and custom 3D engineering tools.</sub>
+
+<br /><br />
+
+<img src="./assets/iopakan.gif" alt="IoPakan" width="600" />
 
 </div>
