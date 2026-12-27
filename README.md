@@ -4,7 +4,7 @@
 
 ---
 
-<h3>Arga Aryanta Indrafata<br /><sub>Purwokerto, Indonesia · Informatics, Universitas Jenderal Soedirman</sub></h3>
+<img src="./assets/name-title.svg" alt="Arga Aryanta Indrafata — Purwokerto, Indonesia · Informatics, Universitas Jenderal Soedirman" width="620" />
 
 **Full-Stack Web · Mobile Engineering · IoT & Embedded Systems · 3D CAD**
 
@@ -22,10 +22,8 @@ I build end-to-end digital and hardware-connected products — from **Next.js fu
 
 | Project | Domain | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
-| [**Bily Interior Purwokerto**](https://github.com/Araraga/bily-interior-purwokerto) | Full-Stack Web & 3D CAD | `Next.js 15` `Prisma` `Three.js` `OpenCASCADE WASM` | Company profile, full Admin CMS & client 3D preview portal (`.stl` / `.step` / `.obj` / `.glb`) by order code. |
 | [**Arsip**](https://github.com/Araraga/arsip-book-sharing) | Android Mobile | `Kotlin` `Jetpack Compose` `Hilt` `Firebase` `ArcGIS` | Location-based physical book sharing & lending app with interactive cover-pin map and WhatsApp handoff. |
 | [**Turbion Calibre T-130**](https://github.com/Araraga/turbion-calibre-t130) | Mechanical CAD | `Parametric CAD` `STEP` `STL` `Horology` | One-minute mechanical desk tourbillon — complete BOM, assembly specs, 3D parts & studio renders. |
-| [**AtmaLab UAJ**](https://github.com/Araraga/atmalab-uaj) | Full-Stack Web | `Next.js` `TypeScript` `Tailwind CSS` | Integrated laboratory & thermal/cold-chain equipment borrowing platform with K3 safety workflows. |
 | [**NODUS Ecosystem**](https://github.com/Araraga/nodus-mobile) | IoT · Mobile · Web | `React Native` `Expo` `React` `Node.js` `LoRa` `MQTT` | End-to-end mountain hiking GPS tracking across firmware, basecamp gateway, cloud API, web & mobile. |
 | [**IoTernak Ecosystem**](https://github.com/Araraga/ioternak_app) | Smart Farming IoT | `Flutter` `Node.js` `PlatformIO` `ESP32` | Smart livestock barn monitoring, automated feeding firmware & cross-platform control app. |
 
