@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-ascii-water.svg" alt="IoT · Software · UI/UX · Mobile" width="640" />
+<img src="./assets/hero-ascii-morph.svg" alt="IoT · Software · UI/UX · Mobile" width="640" />
 
 # Arga Aryanta Indrafata
 
